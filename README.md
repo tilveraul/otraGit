@@ -1,4 +1,4 @@
-#PRACTICA GIT REPASO111112222ss
+#PRACTICA GIT REPASO
 
 
 #asdas que tal todo
