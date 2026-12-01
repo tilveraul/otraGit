@@ -1,0 +1,20 @@
+# dependecias y compilaciones
+
+node_modules
+
+dist/
+build/
+*.exe
+*.dll
+
+
+#variables de entorno y secretos
+
+.env
+.env.*
+
+
+#logs
+
+*.logs
+*.temp
